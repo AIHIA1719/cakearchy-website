@@ -113,10 +113,10 @@ window.CAKEARCHY = {
     { id: 'lemon', name: 'Lemon Drizzle Queen', occasion: 'Birthday', img: 'assets/img/lemon.jpg', from: 45, desc: 'Britain\'s favourite cake, all dressed up. Zingy lemon sponge, a white drizzle and candied lemon crown.' },
     { id: 'biscoff', name: 'Biscoff Boss', occasion: 'Birthday', img: 'assets/img/biscoff.jpg', from: 50, desc: 'Caramel biscuit sponge, Biscoff buttercream, a glossy drip and a crunchy crumb collar.' },
     { id: 'dino', name: 'Dino Disco', occasion: 'Kids', img: 'assets/img/kids.jpg', from: 55, desc: 'Chocolate fudge layers with a dinosaur who definitely came to party.' },
+    { id: 'racer', name: 'Pole Position', occasion: 'Kids', img: 'assets/img/racing.jpg', from: 60, desc: 'Black tyre-tread buttercream, a red racer on top, chequered flags, a trophy and wheels spinning round the base.' },
     { id: 'hello', name: 'Hello Little One', occasion: 'Baby', img: 'assets/img/baby.jpg', from: 50, desc: 'In 2 colourways for boys or girls.' },
     { id: 'fancy', name: 'Fancy Pants', occasion: 'Him/Her', img: 'assets/img/himher.jpg', from: 60, desc: 'A black and pink Lambeth cake with cherries on top. Rules optional.' },
     { id: 'redvelvet', name: 'Red Velvet Rebel', occasion: 'Him/Her', img: 'assets/img/redvelvet.jpg', from: 55, desc: 'Deep red sponge, cream cheese frosting and semi-naked sides. Looks innocent, isn\'t.' },
-    { id: 'crew', name: 'Cupcake Crew', occasion: 'Cupcakes', img: 'assets/img/cupcakes.jpg', from: 18, desc: 'Swirls, sprinkles and a cherry on top. Sold in sixes and twelves.' },
     { id: 'totally', name: 'Totally You', occasion: 'Bespoke', img: 'assets/img/florals.jpg', from: 75, desc: 'Buttercream florals, sculpted toppers or something nobody\'s done yet. Bring the idea, I\'ll make it happen.' }
   ],
 
